@@ -20,7 +20,7 @@ A defensive network-intelligence CLI inspired by the workflow of IP-Tracer. Buil
 ```bash
 pkg update -y
 pkg install python git -y
-git clone https://github.com/YOUR_USERNAME/kuber-ip-intelligence-x.git
+git clone https://github.com/kaptankuber-alt/IP-TRACKER
 cd kuber-ip-intelligence-x
 bash install-termux.sh
 python main.py
@@ -30,7 +30,7 @@ python main.py
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-pip git iputils-ping traceroute
-git clone https://github.com/YOUR_USERNAME/kuber-ip-intelligence-x.git
+git clone https://github.com/kaptankuber-alt/IP-TRACKER
 cd kuber-ip-intelligence-x
 bash install-linux.sh
 python3 main.py
